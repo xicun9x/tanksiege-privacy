@@ -1,6 +1,6 @@
 # tanksiege-privacy
 
-Privacy-policy page for **Tank Siege** (free, ad-supported Android tower-defense game,
+Privacy-policy page for **Turret Siege** (free, ad-supported Android tower-defense game,
 package `com.tanksiege.game`). Served via GitHub Pages.
 
 - Live URL: https://xicun9x.github.io/tanksiege-privacy/
